@@ -55,6 +55,10 @@ def validate(c,r):
   assert a['values']['weaponId'] in ids and ids[a['values']['weaponId']][0]=='weapons'
  for w in c['weapons']:
   for aid in w['values'].get('customAmmoIds') or []:assert ids[aid][0]=='ammo' and ids[aid][1]['values']['weaponId']==w['id']
+ for trait in c['traits']:
+  for target in trait['values'].get('equipmentIds') or []:
+   if target not in ids or ids[target][0] not in ('weapons', 'gear'):
+    raise ValueError(f"{trait['id']}.equipmentIds refers to unknown equipment: {target}")
  return True
 if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('--catalog',type=Path,required=True);p.add_argument('--rules',type=Path,required=True);p.add_argument('--sequence',type=int,required=True);p.add_argument('--output',type=Path,default=Path(__file__).resolve().parents[1]/'loadout/v1');a=p.parse_args()

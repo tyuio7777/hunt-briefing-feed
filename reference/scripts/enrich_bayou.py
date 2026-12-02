@@ -5,18 +5,32 @@ Raw HTML, JS, translated lore and image bytes are NOT exported.
 """
 import argparse, json, re, sys
 from pathlib import Path
-from lxml import html
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from reference_tools.catalog import DOMAINS, FIELDS, encode, digest, stable_id, validate, write
 from reference_tools.source_literal import Reader, hydration
-from scripts.fetch_bayou import ORIGIN, cache_name, roster_links
 
 DATE='2026-11-13'
 PATCH='2.9.1'
 VERSION='0.4.1-research.20261114'
 ROOT=Path(__file__).resolve().parents[1]
 
+def split_ammo_overrides(options):
+    """Separate Bayou's explicit base round from the chamber's selectable alternatives."""
+    stock = None
+    custom = []
+    for option in options or []:
+        if option['name'].endswith('_basic'):
+            if stock is not None:
+                raise ValueError('Multiple stock ammo overrides in one chamber')
+            stock = option
+        else:
+            custom.append(option)
+    return stock, custom
+
 def build(cache, output):
+    from lxml import html
+    from scripts.fetch_bayou import ORIGIN, cache_name, roster_links
+
     summaries=json.loads((ROOT/'config/bayou-summaries-ko.json').read_text())
     aliases=json.loads((ROOT/'config/bayou-id-aliases.json').read_text())
     def ident(domain,name): return aliases.get(domain,{}).get(name,stable_id(domain,name))
@@ -83,9 +97,12 @@ def build(cache, output):
             image_candidate(id,name,skin.get('icon'),path)
     for id,name,w,path,page in source['weapons']:
         card=w.get('cardStats') or {};ammo_ids=[]
+        stock_secondary_deltas = None
         for chamber,options in (('primary',w.get('ammoOverrides')),('secondary',w.get('ammoOverrides2'))):
-            for n,a in enumerate(options or []):
-                if n==0:continue # stock ammunition is in details, not a paid custom-ammo choice
+            stock, custom = split_ammo_overrides(options)
+            if chamber == 'secondary' and stock is not None:
+                stock_secondary_deltas = stock.get('stats')
+            for a in custom:
                 an=a['names']['en'];an_display=an if chamber=='primary' else an+' (secondary)'
                 aid=stable_id('ammo',name+'-'+an_display);ammo_ids.append(aid)
                 delta=a.get('stats') or {};ballistics=a.get('ballistics') or {}
@@ -124,7 +141,7 @@ def build(cache, output):
             'inventoryDomain':'gear' if name in name_ids['gear'] else 'weapons',
             'canonicalInventoryId':name_ids['gear'].get(name,id),
             'familyName':w.get('familyName'),'weaponType':w.get('weaponType'),'actionType':w.get('actionType'),
-            'damageBasis':'in_game_card','damageCardKey':'Damage' if 'Damage' in card else 'Variable Damage','stockSecondaryCardDeltas':((w.get('ammoOverrides2') or [{}])[0].get('stats')),'inGameCardStats':card,'bayouDisplayDamage':w.get('displayDamage'),
+            'damageBasis':'in_game_card','damageCardKey':'Damage' if 'Damage' in card else 'Variable Damage','stockSecondaryCardDeltas':stock_secondary_deltas,'inGameCardStats':card,'bayouDisplayDamage':w.get('displayDamage'),
             'baseProjectileDamage':w.get('perHitDamage'),'pellets':w.get('pellets'),
             'damageFalloffMeters':w.get('damageFalloff'),'falloffCurve':w.get('falloffCurve'),
             'customAmmoSlots':w.get('customAmmoSlots'),'reportedUnlockRank':w.get('unlockRank'),

@@ -39,6 +39,7 @@ def effect(item, effects):
 # Internal-only duplicate weapon entries are mapped to their canonical tool IDs
 # for trait targeting, without silently changing any saved user selections.
 aliases = {k: v['canonicalInventoryId'] for k,v in details.items() if k.startswith('weapon-') and v.get('inventoryDomain') == 'gear'}
+equipment_ids = {item['id'] for domain in ('weapons', 'gear') for item in catalog[domain]}
 for w in catalog['weapons']:
     d = details[w['id']]
     n = d['customAmmoSlots']
@@ -86,7 +87,13 @@ conditions = {'trait-ambidextrous':'dualWield', 'trait-hundred-hands':'fullDraw'
 for t in catalog['traits']:
     d = details[t['id']]
     if d['purchasable'] is False: put(t, 'unlockCondition', 'matchOnly')
-    targets = list(dict.fromkeys(aliases.get(x,x) for x in t['values'].get('equipmentIds') or [] if aliases.get(x,x) in all_items))
+    original_targets = t['values'].get('equipmentIds')
+    targets = list(dict.fromkeys(aliases.get(target, target) for target in original_targets or []))
+    for target in targets:
+        if target not in equipment_ids:
+            raise ValueError(f"{t['id']}.equipmentIds refers to unknown equipment: {target}")
+    if original_targets is not None and targets != original_targets:
+        put(t, 'equipmentIds', targets)
     e = {'type':'ability', 'label':t['values']['effectKo'] or '효과 확인 중', 'targetIds': targets}
     if t['id'] in conditions: e['condition'] = conditions[t['id']]
     elif not targets: e['condition'] = 'gameplay'

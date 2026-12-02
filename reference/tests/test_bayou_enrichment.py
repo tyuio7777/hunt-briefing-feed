@@ -3,6 +3,26 @@ from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from reference_tools.catalog import ROOT,DOMAINS,read,validate,digest,ValidationError
 from reference_tools.source_literal import Reader,LiteralError
+from scripts.enrich_bayou import split_ammo_overrides
+
+class AmmoOverrideTests(unittest.TestCase):
+    def test_lancaster_has_no_stock_row(self):
+        velocity = {'name': 'lancaster_high_velocity', 'priceDollars': 60}
+        poison = {'name': 'lancaster_poison', 'priceDollars': 50}
+        self.assertEqual(split_ammo_overrides([velocity, poison]), (None, [velocity, poison]))
+
+    def test_secondary_stock_stats_follow_the_explicit_stock_record(self):
+        stock = {'name': 'lemat_shell_basic', 'stats': {'Damage': -8}}
+        slug = {'name': 'lemat_shell_slug', 'stats': {'Damage': 33}}
+        for rows in ([stock, slug], [slug, stock]):
+            with self.subTest(rows=rows):
+                self.assertEqual(split_ammo_overrides(rows), (stock, [slug]))
+        self.assertEqual(split_ammo_overrides([slug]), (None, [slug]))
+
+    def test_empty_and_ambiguous_chambers(self):
+        self.assertEqual(split_ammo_overrides(None), (None, []))
+        with self.assertRaises(ValueError):
+            split_ammo_overrides([{'name': 'first_basic'}, {'name': 'second_basic'}])
 
 class LiteralTests(unittest.TestCase):
     def test_devalue_shared_record_without_execution(self):
