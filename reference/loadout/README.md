@@ -43,3 +43,9 @@ publish a strictly increasing sequence. Keep these fields when rebuilding with
 `build_loadout.py`; do not retain old curves when a source observation changes.
 A future rules bundle may specify integer `minimumEditorVersion` > 1 to make the
 current editor read-only; ordinary patch/version changes must remain editable.
+
+## 신규 항목의 이미지 연결
+
+신규 장비의 외부 이미지는 같은 스냅샷의 선택 필드 `catalog.referenceImages`에 기록합니다. 앱의 `reference-images.json`과 같은 `schemaVersion: 1`, `mode: public-reference-links` 형식을 사용합니다. `items`는 카탈로그 항목 ID, `assetId`, 원본 상세 페이지를 연결합니다. `assets`에는 확인한 Bayou WebP 주소, 크기, 바이트 수, SHA-256과 권리 상태를 기록합니다. 관찰일과 변경 근거는 리뷰에 남깁니다.
+
+배포 검증기는 `ref-<16자리 hex>`와 `https://bayouindex.com/icons/<동일 hex>.webp`의 일치 여부 및 원본 페이지·항목 관계를 검사합니다. 외부 이미지에는 `licenseStatus: unverified`, `redistributionApproved: false`를 유지합니다. 앱은 새 스냅샷의 외부 연결을 내장 이미지 목록에 겹쳐 적용하며, 승인 자산이 지정된 항목에서는 기존 `imageAssetId`를 우선합니다.

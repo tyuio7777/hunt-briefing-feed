@@ -45,6 +45,8 @@ for w in catalog['weapons']:
     n = d['customAmmoSlots']
     put(w, 'ammoSlotCount', n)
     put(w, 'weaponType', d.get('weaponType'))
+    if d.get('dualWield') is True:
+        put(w, 'dualWield', True)
     put(w, 'falloffCurve', range_curve(d))
     put(w, 'ammoLayout', 'barrels' if d['alternateBarrel'] else 'pools')
     put(w, 'descriptionKo', d['descriptionKo'])
