@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
-  "latest_version": "1.6.0",
-  "latest_version_code": 24,
+  "latest_version": "1.6.5",
+  "latest_version_code": 25,
   "minimum_supported_version": "1.0.0",
   "mandatory": false,
-  "published_at": "2026-11-28T00:00:00+09:00",
-  "title": "Hunt Briefing v1.6.0",
-  "release_notes": "게이머 비콘에서 최대 3명의 Steam 계정을 등록하고 Hunt: Showdown 시작·종료 감지와 알림을 계정별로 설정할 수 있습니다. 게임 시작 알림에서 로드아웃·최신 브리핑·실시간 공식 정보를 바로 엽니다. 지원 화면의 빈 곳을 두 번 터치해 메모지를 붙이고, 메모 리스트에서 모아 보거나 편집할 수 있습니다. 브리핑 채널 영상에는 다시 볼 시점에 개인 핀을 남기고 삭제를 되돌릴 수 있습니다. 내가 게시한 공유 일정도 같은 기기에서 코드를 구독하고 푸시 알림을 켜면 시작 알림을 예약하도록 수정했습니다.",
+  "published_at": "2026-12-02T00:00:00+09:00",
+  "title": "Hunt Briefing v1.6.5",
+  "release_notes": "랜덤 로드아웃에서 원하는 조건으로 조합을 만들고 보관함에 복제할 수 있습니다. 지원 권총은 아킴보로 장착하고, 무기·도구·소모품은 선택한 스킨을 이미지로 확인할 수 있습니다. 신규 무기 Lancaster와 Lancaster Cleaver의 자료를 반영하고 장비 변경 이력을 보기 쉽게 정리했습니다. 게이머 비콘의 일정표 등록을 켜면 계정별 게임 시작·종료 기록을 일정표에서 확인할 수 있습니다.",
   "download_url": "https://github.com/tyuio7777/hunt-briefing-feed/releases/latest/download/hunt-briefing.apk"
 }
