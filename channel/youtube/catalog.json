@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogRevision": "catalog-34daf86e0e2a4963bb01e5736b8592d7",
-  "publishedAt": "2026-12-03T04:14:28.101984+00:00",
+  "catalogRevision": "catalog-89900346742743b699af02a8fc39b9d6",
+  "publishedAt": "2026-12-03T05:26:28.1894623+00:00",
   "channelId": "UCd-9pZ4Vcmsjw5TsPKWrigw",
   "videos": [
     {
@@ -17,11 +17,11 @@
       "public": true,
       "vod": true,
       "embeddable": true,
-      "contentRevision": "analysis-final-ko-20261203-v1",
+      "contentRevision": "analysis-final-ko-20261203-v2",
       "mediaRevision": "youtube-U9kmB2ztl3w-4388s",
-      "packagePath": "packages/f6ee285415526263ca4f932ab9be0314180827bfbbd03a362d4c182e5af449dd.json",
-      "sha256": "f6ee285415526263ca4f932ab9be0314180827bfbbd03a362d4c182e5af449dd",
-      "bytes": 424176,
+      "packagePath": "packages/d9e8c965987aaa8d60249b7f8d5ff2b848f2bf0fb2dfbe092da6916631aeb6db.json",
+      "sha256": "d9e8c965987aaa8d60249b7f8d5ff2b848f2bf0fb2dfbe092da6916631aeb6db",
+      "bytes": 422840,
       "keywords": [
         "업데이트 2.10",
         "Carrion’s Call",
@@ -91,7 +91,7 @@
         "해금 시점",
         "12월 8일"
       ],
-      "searchText": "업데이트 2.10에서는 개인 MMR을 별 반 개 단위로 표시하고, CryID 친구 목록에서 파티원을 초대할 수 있습니다. 개발진은 쓰러진 헌터가 지닌 장비를 획득하는 방식, 니트로 익스프레스 조정, 새 회복 도구인 혈액 주사기를 시연하며 Carrion’s Call의 챕터별 일정과 커뮤니티 질문에도 답했습니다.\n\n원본 영상 Carrion's Call | Developer Livestream · Hunt: Showdown (Crytek)\nhttps://www.youtube.com/watch?v=U9kmB2ztl3w\nCC BY 4.0 · https://creativecommons.org/licenses/by/4.0/\n공식 영상의 영어 자동 생성 자막을 바탕으로 Hunt Briefing이 한국어로 번역·편집한 비공식 자료입니다.",
+      "searchText": "업데이트 2.10에서는 개인 MMR 등급을 반쪽 별까지 표시한다. 개발진이 든 예에서 6성은 당시 활동 플레이어의 상위 3%다. 별을 나누는 경계가 움직여도 플레이어가 획득한 MMR 점수는 유지된다. 매칭에서는 유럽의 고핑 대기열 기준을 125ms에서 90ms로 낮춰 실험을 이어가고, 미국 서부는 별도 기준으로 시험할 예정이다.\n\n쓰러진 헌터를 수색하면 상대가 지닌 소모품이 스킨과 함께 넘어온다. 구급상자는 상대도 같은 도구와 남은 사용 횟수를 갖고 있어야 보충할 수 있다. 챕터 2 첫날에 나오는 혈액 주사기는 한 번에 체력 75를 회복하며, 프런티어스맨이 있어도 두 번분까지만 충전된다.\n\n개발진은 2.10의 12월 8일 일정과 12월 15일 시작하는 Winter’s Gift를 안내했다. 행사 마지막 보상은 무작위 전설 헌터다. 질의응답에서 15인 로비는 지난 테스트를 반영할 기반 시스템 변경이 먼저 필요하다고 밝혔다.\n\n원본 영상 Carrion's Call | Developer Livestream · Hunt: Showdown (Crytek)\nhttps://www.youtube.com/watch?v=U9kmB2ztl3w\nCC BY 4.0 · https://creativecommons.org/licenses/by/4.0/\n공식 영상의 영어 자동 생성 자막을 바탕으로 Hunt Briefing이 한국어로 번역·편집한 비공식 자료입니다.",
       "translationStatus": "partial",
       "timelineStatus": "partial",
       "gameEffectiveAt": null
