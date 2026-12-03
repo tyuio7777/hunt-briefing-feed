@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogRevision": "catalog-89900346742743b699af02a8fc39b9d6",
-  "publishedAt": "2026-12-03T05:26:28.1894623+00:00",
+  "catalogRevision": "catalog-bdd52af2e8e24bc594442177119ce2b7",
+  "publishedAt": "2026-12-03T09:50:29.7088888+00:00",
   "channelId": "UCd-9pZ4Vcmsjw5TsPKWrigw",
   "videos": [
     {
@@ -109,15 +109,30 @@
       "public": true,
       "vod": true,
       "embeddable": true,
-      "contentRevision": "playback-metadata-v1",
+      "contentRevision": "analysis-final-ko-20261203-trailer-v1",
       "mediaRevision": "youtube-hqP3SU73l0U-182s",
-      "packagePath": "packages/bd244620da5ae4a28cf28f3655df5b4f13ef6caa8d8968078426cd05e9b39e27.json",
-      "sha256": "bd244620da5ae4a28cf28f3655df5b4f13ef6caa8d8968078426cd05e9b39e27",
-      "bytes": 757,
-      "keywords": [],
-      "searchText": "",
-      "translationStatus": "none",
-      "timelineStatus": "none",
+      "packagePath": "packages/99c754a1c67a1c98e54e5f800aa83b4612343d5667b5eac5a353ad39dfdb4d1f.json",
+      "sha256": "99c754a1c67a1c98e54e5f800aa83b4612343d5667b5eac5a353ad39dfdb4d1f",
+      "bytes": 20916,
+      "keywords": [
+        "경쟁자",
+        "생존",
+        "횡재",
+        "경고",
+        "품삯",
+        "몫",
+        "배신",
+        "대면",
+        "생환",
+        "대역",
+        "목격",
+        "과거",
+        "복수",
+        "마지막 대사"
+      ],
+      "searchText": "죽은 줄 알았던 경쟁자가 돌아오자 거액의 보수를 나누려던 일행의 이야기가 뒤집힌다. 하루 일로 일 년치 품삯을 벌 수 있다는 말은 둘이서만 나누자는 제안으로 바뀌고, 돌아온 인물은 자신이 죽는 모습을 지켜본 상대와 결판을 내려 한다. 공식 영상 설명이 안내한 Carrion’s Call 이벤트 시작일은 12월 8일이다.\n\n원본 영상 Carrion's Call | Event Trailer | Hunt: Showdown 1896 · Hunt: Showdown (Crytek)\nhttps://www.youtube.com/watch?v=hqP3SU73l0U\nCC BY 4.0 · https://creativecommons.org/licenses/by/4.0/\n공식 영상의 영어 자동 생성 자막을 참고해 한국어 대사와 효과음 표기를 편집하고 표시 시간을 정했습니다. 요약과 구간 해설은 별도로 작성했습니다.",
+      "translationStatus": "partial",
+      "timelineStatus": "partial",
       "gameEffectiveAt": null
     },
     {
