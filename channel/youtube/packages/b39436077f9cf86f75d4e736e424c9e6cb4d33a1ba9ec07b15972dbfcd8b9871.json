@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "videoId": "U9kmB2ztl3w",
+  "contentRevision": "playback-metadata-v1",
+  "mediaRevision": "youtube-U9kmB2ztl3w-4388s",
+  "language": "ko",
+  "summary": "",
+  "segments": [],
+  "cues": [],
+  "evidence": [],
+  "aliases": [],
+  "translation": {
+    "status": "none",
+    "checkedRanges": [],
+    "reason": "한국어 자막 준비 전"
+  },
+  "timeline": {
+    "status": "none",
+    "checkedRanges": [],
+    "reason": "타임라인 준비 전"
+  },
+  "alignmentVerified": false,
+  "publication": {
+    "status": "published",
+    "createdAt": "2026-12-03T00:53:43.192Z",
+    "reviewedAt": "2026-12-03T00:53:43.192Z",
+    "publishedAt": "2026-12-03T00:53:43.192Z",
+    "distributionConfirmed": true,
+    "sourceTextAllowed": false
+  }
+}
