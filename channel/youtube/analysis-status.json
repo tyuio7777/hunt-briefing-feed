@@ -4,9 +4,8 @@
     {
       "videoId": "U9kmB2ztl3w",
       "mediaRevision": "youtube-U9kmB2ztl3w-4388s",
-      "contentRevision": "playback-metadata-v1",
-      "phase": "running",
-      "runId": "2026-12-03T04:03:08.170Z"
+      "contentRevision": "analysis-final-ko-20261203-v1",
+      "phase": "complete"
     }
   ]
 }
