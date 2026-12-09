@@ -100,12 +100,12 @@
     },
     {
       "event_id": "hunt-carrions-call-start",
-      "title": "Carrion's Call 시작",
-      "summary": "Hunt: Showdown 1896의 다음 이벤트 Carrion's Call이 시작되는 공식 일정입니다. 종료일은 아직 공개되지 않았습니다.",
+      "title": "Carrion's Call",
+      "summary": "Carrion's Call 시즌 이벤트 진행 기간입니다. 시작일은 Crytek 공식 발표(2026-12-08)로 확인되었으며, 종료 예정일은 Crytek Store와 Bayou Index가 공통으로 표시한 2027-03-22입니다. 공식 스토어의 시작일 표기가 불일치하여 종료일은 잠정 일정으로 관리합니다.",
       "start_date": "2026-12-08",
-      "end_date": "2026-12-08",
-      "source_url": "https://www.reddit.com/r/HuntShowdown/comments/1ya7qtd/carrions_call_starts_december_8th/",
-      "status": "confirmed"
+      "end_date": "2027-03-22",
+      "source_url": "https://bayouindex.com/events/carrions-call/",
+      "status": "tentative"
     }
   ],
   "sections": [
