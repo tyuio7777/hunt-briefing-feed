@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "changeType": "korean-editorial-copy",
+  "reviewedAt": "2026-12-09",
+  "baseHead": "b1ca3351020f166d6f9850da8f09fc2e6bd3042b",
+  "baseSequence": 5,
+  "sequence": 6,
+  "sourceDataVersion": "loadout-20261209-r1",
+  "dataVersion": "loadout-20261209-r2",
+  "changes": [
+    {
+      "id": "weapon-lancaster",
+      "field": "descriptionKo",
+      "oldValue": "중형탄 4발을 장전하며 쌍권총으로 장착할 수 있습니다. 재장전할 때 남은 탄도 함께 배출됩니다.",
+      "newValue": "중형탄 권총. 기본 장전 4발, 예비탄 12발. 쌍권총 장착 가능. 재장전 시 남은 탄도 함께 배출.",
+      "sourceFields": {
+        "descriptionKo": {
+          "status": "verified",
+          "sourceUrl": "https://www.huntshowdown.com/releasenotes/en_US/blood-testament-chapter-3-patch-notes",
+          "sourceId": "crytek",
+          "observedAt": "2026-12-02",
+          "sourcePatch": "Blood Testament Chapter 3",
+          "evidenceId": "weapon-lancaster-descriptionKo-lancaster-20261202"
+        },
+        "ammoClass": {
+          "sourceId": "crytek",
+          "sourceUrl": "https://www.huntshowdown.com/releasenotes/en_US/blood-testament-chapter-3-patch-notes",
+          "sourcePatch": "Blood Testament Chapter 3",
+          "observedAt": "2026-12-02",
+          "status": "verified",
+          "evidenceId": "crytek-blood-testament-ch3-20261103"
+        },
+        "weaponType": {
+          "sourceId": "bayou-index",
+          "sourceUrl": "https://bayouindex.com/weapons/lancaster/",
+          "sourcePatch": "2.9.1.35",
+          "observedAt": "2026-12-02",
+          "status": "verified",
+          "evidenceId": "bayou-lancaster-20261202"
+        },
+        "capacity": {
+          "sourceId": "crytek",
+          "sourceUrl": "https://www.huntshowdown.com/releasenotes/en_US/blood-testament-chapter-3-patch-notes",
+          "sourcePatch": "Blood Testament Chapter 3",
+          "observedAt": "2026-12-02",
+          "status": "verified",
+          "evidenceId": "crytek-blood-testament-ch3-20261103"
+        },
+        "reserveAmmo": {
+          "sourceId": "crytek",
+          "sourceUrl": "https://www.huntshowdown.com/releasenotes/en_US/blood-testament-chapter-3-patch-notes",
+          "sourcePatch": "Blood Testament Chapter 3",
+          "observedAt": "2026-12-02",
+          "status": "verified",
+          "evidenceId": "crytek-blood-testament-ch3-20261103"
+        },
+        "dualWield": {
+          "status": "verified",
+          "sourceUrl": "https://bayouindex.com/weapons/lancaster/",
+          "observedAt": "2026-12-02",
+          "sourcePatch": "2.9.1.35",
+          "sourceId": "bayou-index",
+          "evidenceId": "weapon-lancaster-dual-wield-20261202"
+        }
+      }
+    },
+    {
+      "id": "weapon-lancaster-cleaver",
+      "field": "descriptionKo",
+      "oldValue": "중형탄 4발을 장전하며 쌍권총으로 장착할 수 있습니다. 총열 아래 칼날의 근접 공격 동작과 피해량은 게임 내 Heavy Knife와 같습니다.",
+      "newValue": "총열 아래 칼날을 장착한 중형탄 권총. 기본 장전 4발, 예비탄 12발. 쌍권총 장착 가능. 칼날의 공격 동작과 피해량은 Heavy Knife와 동일.",
+      "sourceFields": {
+        "descriptionKo": {
+          "status": "verified",
+          "sourceUrl": "https://www.huntshowdown.com/releasenotes/en_US/blood-testament-chapter-3-patch-notes",
+          "sourceId": "crytek",
+          "observedAt": "2026-12-02",
+          "sourcePatch": "Blood Testament Chapter 3",
+          "evidenceId": "weapon-lancaster-cleaver-descriptionKo-lancaster-20261202"
+        },
+        "ammoClass": {
+          "sourceId": "crytek",
+          "sourceUrl": "https://www.huntshowdown.com/releasenotes/en_US/blood-testament-chapter-3-patch-notes",
+          "sourcePatch": "Blood Testament Chapter 3",
+          "observedAt": "2026-12-02",
+          "status": "verified",
+          "evidenceId": "crytek-blood-testament-ch3-20261103"
+        },
+        "weaponType": {
+          "sourceId": "bayou-index",
+          "sourceUrl": "https://bayouindex.com/weapons/lancaster-cleaver/",
+          "sourcePatch": "2.9.1.35",
+          "observedAt": "2026-12-02",
+          "status": "verified",
+          "evidenceId": "bayou-lancaster-cleaver-20261202"
+        },
+        "capacity": {
+          "sourceId": "crytek",
+          "sourceUrl": "https://www.huntshowdown.com/releasenotes/en_US/blood-testament-chapter-3-patch-notes",
+          "sourcePatch": "Blood Testament Chapter 3",
+          "observedAt": "2026-12-02",
+          "status": "verified",
+          "evidenceId": "crytek-blood-testament-ch3-20261103"
+        },
+        "reserveAmmo": {
+          "sourceId": "crytek",
+          "sourceUrl": "https://www.huntshowdown.com/releasenotes/en_US/blood-testament-chapter-3-patch-notes",
+          "sourcePatch": "Blood Testament Chapter 3",
+          "observedAt": "2026-12-02",
+          "status": "verified",
+          "evidenceId": "crytek-blood-testament-ch3-20261103"
+        },
+        "dualWield": {
+          "status": "verified",
+          "sourceUrl": "https://bayouindex.com/weapons/lancaster-cleaver/",
+          "observedAt": "2026-12-02",
+          "sourcePatch": "2.9.1.35",
+          "sourceId": "bayou-index",
+          "evidenceId": "weapon-lancaster-cleaver-dual-wield-20261202"
+        }
+      }
+    }
+  ]
+}
