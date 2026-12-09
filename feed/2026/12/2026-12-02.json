@@ -101,11 +101,17 @@
     {
       "event_id": "hunt-carrions-call-start",
       "title": "Carrion's Call",
-      "summary": "Carrion's Call 시즌 이벤트 진행 기간입니다. 시작일은 Crytek 공식 발표(2026-12-08)로 확인되었으며, 종료 예정일은 Crytek Store와 Bayou Index가 공통으로 표시한 2027-03-22입니다. 공식 스토어의 시작일 표기가 불일치하여 종료일은 잠정 일정으로 관리합니다.",
+      "summary": "2026-12-08 공식 개시된 Carrion's Call 시즌 이벤트입니다. 종료 예정일 2027-03-22는 Crytek Store 및 Bayou Index 기준이며 공식 스토어 시작일 표기 불일치로 잠정입니다.",
       "start_date": "2026-12-08",
       "end_date": "2027-03-22",
       "source_url": "https://bayouindex.com/events/carrions-call/",
-      "status": "tentative"
+      "status": "confirmed",
+      "kind": "play",
+      "event_type": "season",
+      "start_date_status": "confirmed",
+      "end_date_status": "tentative",
+      "participation": "게임 내 시즌 이벤트 및 배틀패스 참여. 보상 조건은 공식 안내 확인.",
+      "platforms": "PC / PS5 / Xbox Series X|S"
     }
   ],
   "sections": [
