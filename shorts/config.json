@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "channels": [
+    {
+      "source_type": "Personal",
+      "channel_handle": "@croissant79",
+      "channel_id": "UCCiKARVi99iDAYbuSP29s9g",
+      "channel_name": "Danjoo-Kim (Croissant)",
+      "limit": 3
+    },
+    {
+      "source_type": "Official",
+      "channel_handle": "@huntshowdown",
+      "channel_id": "UCd-9pZ4Vcmsjw5TsPKWrigw",
+      "channel_name": "Hunt: Showdown",
+      "limit": 3
+    }
+  ]
+}

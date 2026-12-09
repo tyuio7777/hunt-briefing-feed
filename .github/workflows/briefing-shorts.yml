@@ -1,0 +1,30 @@
+name: Briefing Shorts metadata
+
+on:
+  schedule:
+    - cron: '32 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: briefing-shorts-main
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.repository == 'tyuio7777/hunt-briefing-feed' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 9
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - run: python3 -m unittest discover -s tools/briefing_shorts -p 'test_*.py'
+      - name: Collect and publish verified Shorts
+        env:
+          WEB_DATA_API_KEY: ${{ secrets.WEB_DATA_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/briefing_shorts/publish.py
