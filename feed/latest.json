@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-05T09:00:00+09:00",
+  "updated_at": "2026-12-09T09:00:00+09:00",
   "status": "ready",
   "issue": {
-    "id": "2026-12-05",
-    "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
-    "subtitle": "Update 2.10 공개 · Reap Stage 5 94% · 12월 8일 전환",
-    "published_at": "2026-12-05T09:00:00+09:00",
-    "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-05.json",
-    "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-05.html",
+    "id": "2026-12-09",
+    "title": "공식 6건 · 커뮤니티 7건 · 루머 2건",
+    "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 · Winter's Gift 보상 확정",
+    "published_at": "2026-12-09T09:00:00+09:00",
+    "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.json",
+    "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.html",
     "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
   }
 }
