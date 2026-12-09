@@ -1,0 +1,475 @@
+{
+  "schemaVersion": 1,
+  "observedAt": "2026-12-09",
+  "baseHead": "e5f1c7be6ac6b8d8030648dbaa04a91dbfdd8616",
+  "baseSequence": 4,
+  "sequence": 5,
+  "dataVersion": "loadout-20261209-r1",
+  "changes": [
+    {
+      "id": "weapon-nitro-express",
+      "field": "priceHuntDollars",
+      "oldValue": 1015,
+      "newValue": 715,
+      "sourceUrl": "https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes",
+      "observedAt": "2026-12-09",
+      "evidenceId": "hunt-210-20261209"
+    },
+    {
+      "id": "weapon-mosin-nagant-avtomat",
+      "field": "priceHuntDollars",
+      "oldValue": 1250,
+      "newValue": 850,
+      "sourceUrl": "https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes",
+      "observedAt": "2026-12-09",
+      "evidenceId": "hunt-210-20261209"
+    },
+    {
+      "id": "weapon-lemat",
+      "field": "damage",
+      "oldValue": 97,
+      "newValue": 87,
+      "sourceUrl": "https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes",
+      "observedAt": "2026-12-09",
+      "evidenceId": "hunt-210-20261209"
+    },
+    {
+      "id": "weapon-lemat",
+      "field": "velocityMps",
+      "oldValue": 375,
+      "newValue": 345,
+      "sourceUrl": "https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes",
+      "observedAt": "2026-12-09",
+      "evidenceId": "hunt-210-20261209"
+    },
+    {
+      "id": "ammo-lemat-fmj-ammo",
+      "field": "damage",
+      "oldValue": 97,
+      "newValue": 87,
+      "sourceUrl": "https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes",
+      "observedAt": "2026-12-09",
+      "evidenceId": "hunt-210-20261209"
+    },
+    {
+      "id": "ammo-lemat-fmj-ammo",
+      "field": "velocityMps",
+      "oldValue": 335,
+      "newValue": 305,
+      "sourceUrl": "https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes",
+      "observedAt": "2026-12-09",
+      "evidenceId": "hunt-210-20261209"
+    },
+    {
+      "id": "ammo-lemat-high-velocity-ammo",
+      "field": "damage",
+      "oldValue": 92,
+      "newValue": 81,
+      "sourceUrl": "https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes",
+      "observedAt": "2026-12-09",
+      "evidenceId": "hunt-210-20261209"
+    },
+    {
+      "id": "ammo-lemat-high-velocity-ammo",
+      "field": "velocityMps",
+      "oldValue": 450,
+      "newValue": 420,
+      "sourceUrl": "https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes",
+      "observedAt": "2026-12-09",
+      "evidenceId": "hunt-210-20261209"
+    },
+    {
+      "id": "weapon-lemat",
+      "field": "dropMeters",
+      "oldValue": 75,
+      "newValue": 72,
+      "sourceUrl": "https://bayouindex.com/weapons/lemat/",
+      "observedAt": "2026-12-09",
+      "evidenceId": "bayou-210-weapon-lemat-20261209"
+    },
+    {
+      "id": "ammo-lemat-fmj-ammo",
+      "field": "dropMeters",
+      "oldValue": 70,
+      "newValue": 67,
+      "sourceUrl": "https://bayouindex.com/weapons/lemat/",
+      "observedAt": "2026-12-09",
+      "evidenceId": "bayou-210-ammo-lemat-fmj-ammo-20261209"
+    },
+    {
+      "id": "ammo-lemat-high-velocity-ammo",
+      "field": "dropMeters",
+      "oldValue": 85,
+      "newValue": 82,
+      "sourceUrl": "https://bayouindex.com/weapons/lemat/",
+      "observedAt": "2026-12-09",
+      "evidenceId": "bayou-210-ammo-lemat-high-velocity-ammo-20261209"
+    },
+    {
+      "id": "ammo-lemat-incendiary-ammo",
+      "field": "dropMeters",
+      "oldValue": 75,
+      "newValue": 72,
+      "sourceUrl": "https://bayouindex.com/weapons/lemat/",
+      "observedAt": "2026-12-09",
+      "evidenceId": "bayou-210-ammo-lemat-incendiary-ammo-20261209"
+    },
+    {
+      "id": "ammo-lemat-incendiary-ammo",
+      "field": "damage",
+      "oldValue": 97,
+      "newValue": 87,
+      "sourceUrl": "https://bayouindex.com/weapons/lemat/",
+      "observedAt": "2026-12-09",
+      "evidenceId": "bayou-210-ammo-lemat-incendiary-ammo-20261209"
+    },
+    {
+      "id": "ammo-lemat-incendiary-ammo",
+      "field": "velocityMps",
+      "oldValue": 375,
+      "newValue": 345,
+      "sourceUrl": "https://bayouindex.com/weapons/lemat/",
+      "observedAt": "2026-12-09",
+      "evidenceId": "bayou-210-ammo-lemat-incendiary-ammo-20261209"
+    },
+    {
+      "id": "weapon-lemat",
+      "field": "secondaryStats",
+      "oldValue": {
+        "damage": 158,
+        "dropMeters": 10,
+        "velocityMps": 350,
+        "reloadSeconds": 4,
+        "capacity": 1,
+        "reserveAmmo": 2
+      },
+      "newValue": {
+        "damage": 158,
+        "dropMeters": 10,
+        "velocityMps": 350,
+        "reloadSeconds": 4,
+        "capacity": 1,
+        "reserveAmmo": 1
+      },
+      "sourceUrl": "https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes",
+      "observedAt": "2026-12-09",
+      "evidenceId": "hunt-210-20261209"
+    },
+    {
+      "id": "ammo-lemat-dragon-breath-secondary",
+      "field": "reserveAmmo",
+      "oldValue": 2,
+      "newValue": 1,
+      "sourceUrl": "https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes",
+      "observedAt": "2026-12-09",
+      "evidenceId": "hunt-210-20261209"
+    },
+    {
+      "id": "ammo-lemat-slug-secondary",
+      "field": "reserveAmmo",
+      "oldValue": 1,
+      "newValue": 0,
+      "sourceUrl": "https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes",
+      "observedAt": "2026-12-09",
+      "evidenceId": "hunt-210-20261209"
+    },
+    {
+      "id": "ammo-lemat-starshell-secondary",
+      "field": "reserveAmmo",
+      "oldValue": 2,
+      "newValue": 1,
+      "sourceUrl": "https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes",
+      "observedAt": "2026-12-09",
+      "evidenceId": "hunt-210-20261209"
+    },
+    {
+      "id": "weapon-nitro-express",
+      "field": "falloffCurve",
+      "oldValue": [
+        [
+          10,
+          1
+        ],
+        [
+          25,
+          0.65
+        ],
+        [
+          40,
+          0.43
+        ],
+        [
+          70,
+          0.25
+        ],
+        [
+          100,
+          0.2
+        ]
+      ],
+      "newValue": [
+        [
+          10,
+          1
+        ],
+        [
+          25,
+          0.65
+        ],
+        [
+          40,
+          0.45
+        ],
+        [
+          70,
+          0.3
+        ],
+        [
+          100,
+          0.21
+        ]
+      ],
+      "sourceUrl": "https://bayouindex.com/weapons/nitro-express/",
+      "observedAt": "2026-12-09",
+      "evidenceId": "bayou-210-weapon-nitro-express-20261209"
+    },
+    {
+      "id": "ammo-nitro-express-explosive-ammo",
+      "field": "falloffCurve",
+      "oldValue": [
+        [
+          10,
+          1
+        ],
+        [
+          25,
+          0.65
+        ],
+        [
+          40,
+          0.43
+        ],
+        [
+          70,
+          0.25
+        ],
+        [
+          100,
+          0.2
+        ]
+      ],
+      "newValue": [
+        [
+          10,
+          1
+        ],
+        [
+          25,
+          0.65
+        ],
+        [
+          40,
+          0.45
+        ],
+        [
+          70,
+          0.3
+        ],
+        [
+          100,
+          0.21
+        ]
+      ],
+      "sourceUrl": "https://bayouindex.com/weapons/nitro-express/",
+      "observedAt": "2026-12-09",
+      "evidenceId": "bayou-210-ammo-nitro-express-explosive-ammo-20261209"
+    },
+    {
+      "id": "gear-knife",
+      "field": "lightDamage",
+      "oldValue": 52,
+      "newValue": 59,
+      "sourceUrl": "https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes",
+      "observedAt": "2026-12-09",
+      "evidenceId": "hunt-210-20261209"
+    },
+    {
+      "id": "gear-knife",
+      "field": "lightStamina",
+      "oldValue": 20,
+      "newValue": 13,
+      "sourceUrl": "https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes",
+      "observedAt": "2026-12-09",
+      "evidenceId": "hunt-210-20261209"
+    },
+    {
+      "id": "gear-heavy-knife",
+      "field": "heavyStamina",
+      "oldValue": 25,
+      "newValue": 20,
+      "sourceUrl": "https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes",
+      "observedAt": "2026-12-09",
+      "evidenceId": "hunt-210-20261209"
+    },
+    {
+      "id": "gear-stalker-beetle",
+      "field": "damage",
+      "oldValue": 50,
+      "newValue": 35,
+      "sourceUrl": "https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes",
+      "observedAt": "2026-12-09",
+      "evidenceId": "hunt-210-20261209"
+    },
+    {
+      "id": "trait-packmule",
+      "field": "effectKo",
+      "oldValue": "헌터 수색이나 도구 상자 이용 시 물품 하나를 추가 획득.",
+      "newValue": "헌터 수색 시 가능한 경우 도구 1회분 또는 소모품 1개를 추가 획득하며, 추가 획득이 없을 수도 있음. 도구 상자 이용 시 물품 하나를 추가 획득.",
+      "sourceUrl": "https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes",
+      "observedAt": "2026-12-09",
+      "evidenceId": "hunt-210-20261209"
+    },
+    {
+      "id": "trait-packmule",
+      "field": "effectStructured",
+      "oldValue": {
+        "effects": [
+          {
+            "type": "ability",
+            "label": "헌터 수색이나 도구 상자 이용 시 물품 하나를 추가 획득.",
+            "targetIds": [],
+            "condition": "gameplay"
+          }
+        ]
+      },
+      "newValue": {
+        "effects": [
+          {
+            "type": "ability",
+            "label": "헌터 수색 시 가능한 경우 도구 1회분 또는 소모품 1개를 추가 획득하며, 추가 획득이 없을 수도 있음. 도구 상자 이용 시 물품 하나를 추가 획득.",
+            "targetIds": [],
+            "condition": "gameplay"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes",
+      "observedAt": "2026-12-09",
+      "evidenceId": "hunt-210-20261209"
+    },
+    {
+      "id": "trait-shadow-leap",
+      "field": "effectKo",
+      "oldValue": "다크 사이트에서 50m 이내 몬스터에게 이동하며 즉시 처치; 표적·워터데빌·바일위버·미트헤드·브루트·우르사 모르티스 제외.",
+      "newValue": "다크 사이트에서 50m 이내 몬스터에게 이동하며 즉시 처치; 표적·워터데빌·바일위버·미트헤드·브루트·우르사 모르티스 제외. Catalyst를 함께 장착하면 미트헤드·브루트·우르사 모르티스도 이동 대상으로 선택 가능.",
+      "sourceUrl": "https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes",
+      "observedAt": "2026-12-09",
+      "evidenceId": "hunt-210-20261209"
+    },
+    {
+      "id": "trait-shadow-leap",
+      "field": "effectStructured",
+      "oldValue": {
+        "effects": [
+          {
+            "type": "ability",
+            "label": "다크 사이트에서 50m 이내 몬스터에게 이동하며 즉시 처치; 표적·워터데빌·바일위버·미트헤드·브루트·우르사 모르티스 제외.",
+            "targetIds": [],
+            "condition": "gameplay"
+          }
+        ]
+      },
+      "newValue": {
+        "effects": [
+          {
+            "type": "ability",
+            "label": "다크 사이트에서 50m 이내 몬스터에게 이동하며 즉시 처치; 표적·워터데빌·바일위버·미트헤드·브루트·우르사 모르티스 제외. Catalyst를 함께 장착하면 미트헤드·브루트·우르사 모르티스도 이동 대상으로 선택 가능.",
+            "targetIds": [],
+            "condition": "gameplay"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes",
+      "observedAt": "2026-12-09",
+      "evidenceId": "hunt-210-20261209"
+    },
+    {
+      "id": "trait-catalyst",
+      "field": "effectKo",
+      "oldValue": "함께 장착한 Beastface·Kiteskin·Vigilant·Pain Sense·Frontiersman의 조건부 효과를 활성화.",
+      "newValue": "함께 장착한 Beastface·Kiteskin·Vigilant·Pain Sense·Frontiersman의 조건부 효과를 활성화. Shadow Leap과 함께 장착하면 미트헤드·브루트·우르사 모르티스로 이동 가능.",
+      "sourceUrl": "https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes",
+      "observedAt": "2026-12-09",
+      "evidenceId": "hunt-210-20261209"
+    },
+    {
+      "id": "trait-catalyst",
+      "field": "effectStructured",
+      "oldValue": {
+        "effects": [
+          {
+            "type": "traitSynergy",
+            "label": "함께 선택한 특성의 추가 효과 · 개별 조건 확인",
+            "traitIds": [
+              "trait-beastface",
+              "trait-kiteskin",
+              "trait-vigilant",
+              "trait-pain-sense",
+              "trait-frontiersman"
+            ],
+            "condition": "gameplay"
+          }
+        ]
+      },
+      "newValue": {
+        "effects": [
+          {
+            "type": "traitSynergy",
+            "label": "함께 선택한 특성의 추가 효과 · 개별 조건 확인",
+            "traitIds": [
+              "trait-beastface",
+              "trait-kiteskin",
+              "trait-vigilant",
+              "trait-pain-sense",
+              "trait-frontiersman",
+              "trait-shadow-leap"
+            ],
+            "condition": "gameplay"
+          }
+        ]
+      },
+      "sourceUrl": "https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes",
+      "observedAt": "2026-12-09",
+      "evidenceId": "hunt-210-20261209"
+    }
+  ],
+  "conflictsAndUnconfirmed": [
+    {
+      "topic": "LeMat secondary card deltas",
+      "result": "Primary card reduction changes derived secondary card values in Bayou while patch only specifies secondary reserve. Preserve secondary damage/drop/velocity and special-shell damage; do not apply primary nerf to secondary barrel."
+    },
+    {
+      "topic": "Knife stamina prose",
+      "result": "Official numeric drain 20 to 13 used. Contradictory 5 instead of 8 swipes prose not applied."
+    },
+    {
+      "topic": "Weapon melee and Bomb Lance spread",
+      "result": "Weapon schema has no established melee damage/stamina or spread fields. Do not overwrite ranged card damage with melee values. Official melee improvements recorded for later schema-supported work."
+    },
+    {
+      "topic": "Nitro body zones",
+      "result": "Body-zone kill/damage statements are not card damage or falloff samples. Card damage retained; only literal Bayou projectile curve updated."
+    },
+    {
+      "topic": "LeMat Carbine Marksman HV bugfix",
+      "result": "No new exact numeric values verified; existing values retained."
+    },
+    {
+      "topic": "Images",
+      "result": "No image files fetched or redistributed; existing references and rights state retained."
+    },
+    {
+      "topic": "Bayou gear hydration",
+      "result": "Gear pages accessible but hydration lacks gear numbers; official explicit numeric changes used."
+    }
+  ]
+}
