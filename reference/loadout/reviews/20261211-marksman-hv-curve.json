@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "observedAt": "2026-12-11",
+  "baseHead": "6826574ed89fe328f032279ab211452eb711c9cc",
+  "baseSequence": 6,
+  "sequence": 7,
+  "dataVersion": "loadout-20261211-r1",
+  "changes": [
+    {
+      "id": "ammo-lemat-carbine-marksman-high-velocity-ammo",
+      "field": "falloffCurve",
+      "oldValue": null,
+      "newValue": [
+        [
+          20,
+          1
+        ],
+        [
+          50,
+          0.62
+        ],
+        [
+          100,
+          0.51
+        ]
+      ],
+      "oldFieldReview": {
+        "status": "missing",
+        "sourceUrl": "https://bayouindex.com/weapons/lemat-carbine-marksman/",
+        "observedAt": "2026-11-13",
+        "sourcePatch": "2.9.1",
+        "sourceId": "bayou-index",
+        "evidenceId": "offline-adapter-source-observation"
+      },
+      "newFieldReview": {
+        "status": "verified",
+        "sourceUrl": "https://bayouindex.com/weapons/lemat-carbine-marksman/",
+        "sourceId": "bayou-index",
+        "sourcePatch": "2.10",
+        "observedAt": "2026-12-11",
+        "evidenceId": "bayou-210-lemat-carbine-marksman-hv-curve-20261211"
+      },
+      "evidenceIds": [
+        "hunt-210-marksman-hv-fix-20261211",
+        "bayou-210-lemat-carbine-marksman-hv-curve-20261211"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "evidenceId": "hunt-210-marksman-hv-fix-20261211",
+      "sourceUrl": "https://www.huntshowdown.com/releasenotes/en_US/210-carrion-s-call-release-notes",
+      "observedAt": "2026-12-11",
+      "finding": "Official arsenal bug fix identifies LeMat Carbine Marksman High Velocity ammo incorrectly using FMJ properties. Exact curve values are supplemental Bayou observations, not numbers published by Crytek."
+    },
+    {
+      "evidenceId": "bayou-210-lemat-carbine-marksman-hv-curve-20261211",
+      "sourceUrl": "https://bayouindex.com/weapons/lemat-carbine-marksman/",
+      "observedAt": "2026-12-11",
+      "selector": "weapon.ammoOverrides[ammoType=CompactHighvelocity].falloffCurve",
+      "value": [
+        [
+          20,
+          1
+        ],
+        [
+          50,
+          0.62
+        ],
+        [
+          100,
+          0.51
+        ]
+      ],
+      "ammoName": "lemat_compact_high_velocity",
+      "damageSource": "CompactBullet",
+      "penetrationAmmo": "compact_highvelocity",
+      "finding": "Direct literal curve for this primary-barrel custom ammo. Not inherited from primary stock or secondary barrel."
+    }
+  ],
+  "conflictsAndUnconfirmed": [
+    {
+      "topic": "Damage basis",
+      "result": "Curve stores projectile damage multipliers by distance. Existing card damage 101, velocity 560, drop 150, capacity 9 and reserve 12 agree with source card deltas and ammo ballistics and remain unchanged. Source displayDamage 108 differs from base card Damage 107; retain explicit card damage and do not use body simulation values."
+    },
+    {
+      "topic": "LeMat secondary card deltas",
+      "result": "Previously documented inconsistent secondary card deltas remain unresolved; all secondary fields retained."
+    },
+    {
+      "topic": "Other 2.10 changes",
+      "result": "Previously published price, primary LeMat and Nitro curve changes remain in active snapshot. No weapon melee schema expansion performed."
+    },
+    {
+      "topic": "Images",
+      "result": "Existing image references and rights metadata preserved; no image files requested."
+    }
+  ],
+  "validation": {
+    "publisher": "pass before publishing",
+    "existingIds": "unchanged",
+    "rules": "unchanged",
+    "scope": "snapshot, active manifest and this review only; all outside-reference blob SHAs must match base tree"
+  }
+}
