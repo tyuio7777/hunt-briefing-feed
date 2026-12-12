@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-09T09:00:00+09:00",
+  "updated_at": "2026-12-12T09:00:00+09:00",
   "status": "ready",
   "issue": {
-    "id": "2026-12-09",
-    "title": "공식 6건 · 커뮤니티 6건 · 루머 2건",
-    "subtitle": "Carrion's Call 적용 · Pearl of the Bayou 출시 예정 · Winter's Gift 보상 확정",
-    "published_at": "2026-12-09T09:00:00+09:00",
-    "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.json",
-    "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-09.html",
+    "id": "2026-12-12",
+    "title": "공식 5건 · 커뮤니티 7건 · 루머 2건",
+    "subtitle": "DLL 수정 빌드 · Pearl DLC 라이브 · Winter's Gift D-3",
+    "published_at": "2026-12-12T09:00:00+09:00",
+    "json_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.json",
+    "html_url": "https://raw.githubusercontent.com/tyuio7777/hunt-briefing-feed/main/feed/2026/12/2026-12-12.html",
     "hero_image_url": "https://i.ytimg.com/vi/hqP3SU73l0U/maxresdefault.jpg"
   }
 }
