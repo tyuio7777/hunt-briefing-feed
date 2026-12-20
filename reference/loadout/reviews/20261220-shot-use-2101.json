@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "observedAt": "2026-12-20",
+  "baseHead": "f663f205d91b8e6ed9321fa559fe71cdcc26676f",
+  "baseSequence": 7,
+  "sequence": 8,
+  "dataVersion": "loadout-20261220-r1",
+  "changes": [
+    {
+      "id": "gear-recovery-shot",
+      "field": "effect",
+      "oldValue": "잃은 체력 구간 하나를 복구.",
+      "newValue": "잃은 체력 구간 하나를 복구. 사용 조건을 충족하지 않아도 사용하여 소모 가능. 체력이 가득 찬 상태에서 사용하면 마지막 체력 구간에 숯화(Charcoal) 효과를 부여하지 않음.",
+      "oldFieldReview": {
+        "evidenceId": "bayou-gear-recovery-shot-20261113",
+        "observedAt": "2026-11-13",
+        "sourceId": "bayou-index",
+        "sourcePatch": "2.9.1",
+        "sourceUrl": "https://bayouindex.com/gear/recovery-shot/",
+        "status": "verified"
+      },
+      "newFieldReview": {
+        "status": "verified",
+        "sourceUrl": "https://www.huntshowdown.com/releasenotes/en_US/2101-patch-notes",
+        "sourceId": "hunt-official",
+        "sourcePatch": "2.10.1",
+        "observedAt": "2026-12-20",
+        "evidenceId": "hunt-2101-shot-use-20261220"
+      },
+      "supplementalSourceUrl": "https://bayouindex.com/gear/recovery-shot/",
+      "supplementalEvidenceId": "bayou-gear-recovery-shot-20261220"
+    },
+    {
+      "id": "gear-vitality-shot",
+      "field": "effect",
+      "oldValue": "체력을 즉시 전부 회복.",
+      "newValue": "체력을 즉시 전부 회복. 사용 조건을 충족하지 않아도 사용하여 소모 가능.",
+      "oldFieldReview": {
+        "evidenceId": "bayou-gear-vitality-shot-20261113",
+        "observedAt": "2026-11-13",
+        "sourceId": "bayou-index",
+        "sourcePatch": "2.9.1",
+        "sourceUrl": "https://bayouindex.com/gear/vitality-shot/",
+        "status": "verified"
+      },
+      "newFieldReview": {
+        "status": "verified",
+        "sourceUrl": "https://www.huntshowdown.com/releasenotes/en_US/2101-patch-notes",
+        "sourceId": "hunt-official",
+        "sourcePatch": "2.10.1",
+        "observedAt": "2026-12-20",
+        "evidenceId": "hunt-2101-shot-use-20261220"
+      },
+      "supplementalSourceUrl": "https://bayouindex.com/gear/vitality-shot/",
+      "supplementalEvidenceId": "bayou-gear-vitality-shot-20261220"
+    },
+    {
+      "id": "gear-vitality-shot-weak",
+      "field": "effect",
+      "oldValue": "체력 75를 즉시 회복.",
+      "newValue": "체력 75를 즉시 회복. 사용 조건을 충족하지 않아도 사용하여 소모 가능.",
+      "oldFieldReview": {
+        "evidenceId": "bayou-gear-vitality-shot-weak-20261113",
+        "observedAt": "2026-11-13",
+        "sourceId": "bayou-index",
+        "sourcePatch": "2.9.1",
+        "sourceUrl": "https://bayouindex.com/gear/vitality-shot-weak/",
+        "status": "verified"
+      },
+      "newFieldReview": {
+        "status": "verified",
+        "sourceUrl": "https://www.huntshowdown.com/releasenotes/en_US/2101-patch-notes",
+        "sourceId": "hunt-official",
+        "sourcePatch": "2.10.1",
+        "observedAt": "2026-12-20",
+        "evidenceId": "hunt-2101-shot-use-20261220"
+      },
+      "supplementalSourceUrl": "https://bayouindex.com/gear/vitality-shot-weak/",
+      "supplementalEvidenceId": "bayou-gear-vitality-shot-weak-20261220"
+    }
+  ],
+  "evidence": [
+    {
+      "evidenceId": "hunt-2101-shot-use-20261220",
+      "sourceUrl": "https://www.huntshowdown.com/releasenotes/en_US/2101-patch-notes",
+      "observedAt": "2026-12-20",
+      "publishedAt": "2026-12-15",
+      "finding": "All three shots can be consumed without meeting their usual use conditions. Recovery Shot at full health does not apply Charcoal to the last health chunk."
+    },
+    {
+      "evidenceId": "bayou-gear-recovery-shot-20261220",
+      "sourceUrl": "https://bayouindex.com/gear/recovery-shot/",
+      "observedAt": "2026-12-20",
+      "finding": "Public Bayou item description and price agree with existing baseline. The new use-condition behavior is sourced to Crytek."
+    },
+    {
+      "evidenceId": "bayou-gear-vitality-shot-20261220",
+      "sourceUrl": "https://bayouindex.com/gear/vitality-shot/",
+      "observedAt": "2026-12-20",
+      "finding": "Public Bayou item description and price agree with existing baseline. The new use-condition behavior is sourced to Crytek."
+    },
+    {
+      "evidenceId": "bayou-gear-vitality-shot-weak-20261220",
+      "sourceUrl": "https://bayouindex.com/gear/vitality-shot-weak/",
+      "observedAt": "2026-12-20",
+      "finding": "Public Bayou item description and price agree with existing baseline. The new use-condition behavior is sourced to Crytek."
+    }
+  ],
+  "conflictsAndUnconfirmed": [
+    {
+      "topic": "Bayou patch coverage",
+      "result": "Bayou short descriptions do not describe the new use-condition behavior; official 2.10.1 notes take precedence for the appended statements."
+    },
+    {
+      "topic": "Numbers and damage semantics",
+      "result": "No new price, healing amount, duration, ammo, melee, projectile or body-zone values inferred. Existing numeric/null fields retained."
+    },
+    {
+      "topic": "Images and other systems",
+      "result": "Image references and rights retained; no image files fetched. No schedule, feed, notification, archive or application logic changed."
+    }
+  ]
+}
